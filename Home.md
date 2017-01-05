@@ -50,6 +50,6 @@ Chrome でしか動作しません。
 
 ```
 function square(n){
-  return n*n;
+  return n * n;
 }
 ```
