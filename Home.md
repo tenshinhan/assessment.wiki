@@ -23,6 +23,8 @@ Chrome でしか動作しません。
 - ぶどう
 - みかん
 
-1. 1番
+1. １番
 1. ２番
 1. ３番
+
+[niconico動画](http://www.nicovideo.jp)
