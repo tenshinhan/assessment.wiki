@@ -47,3 +47,9 @@ Chrome でしか動作しません。
 <td>ばなな</td><td>くるま</td>
 </tr>
 </table>
+
+```
+function square(n){
+  return n*n;
+}
+```
